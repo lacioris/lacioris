@@ -8,7 +8,9 @@
 
 <br />
 
-Final-year **Software Engineering** student at **Dalat University** (CTK46-PM), currently interning at the university's **IT Center** where I build and deploy IT Helpdesk and lab asset management systems. Focused on clean full-stack architecture, reliable Dockerized deployments, and maintainable code.
+Final-year **Software Engineering** student at **Dalat University** (CTK46), formerly interning at the university's **IT Center** where I built and deployed IT Helpdesk and lab asset management systems. Focused on clean full-stack architecture, reliable Dockerized deployments, and maintainable code.
+
+<sub>📍 Da Lat, Vietnam · Open to Full-stack Developer &amp; IT Systems roles</sub>
 
 ---
 
