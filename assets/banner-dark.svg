@@ -96,11 +96,10 @@
     </text>
 
     <!-- Razor-thin crimson rule -->
-    <line x1="54" y1="138" x2="118" y2="138" stroke="url(#crimson-bar)" stroke-width="1.4" />
+    <line x1="54" y1="142" x2="118" y2="142" stroke="url(#crimson-bar)" stroke-width="1.4" />
 
-    <!-- Poised tagline + hanging-punctuation signature epigraph -->
-    <text x="54" y="164" fill="#DED3E6" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" letter-spacing="0.2">Delicate interfaces, unforgiving systems.</text>
-    <text x="48.5" y="191" fill="#B098C2" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-style="italic" letter-spacing="0.35">“The curtain falls, but the dream goes on.”</text>
+    <!-- Hanging-punctuation signature epigraph -->
+    <text x="48.5" y="176" fill="#C9B8D6" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-style="italic" letter-spacing="0.35">“The curtain falls, but the dream goes on.”</text>
 
     <!-- Right column: Calligraphic Red Spider Lily (Higanbana) -->
     <g>

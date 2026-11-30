@@ -1,14 +1,13 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=7" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-light.svg?v=7" />
-  <img width="100%" src="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=7" alt="Lacioris — Lycoris Radiata" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-light.svg?v=8" />
+  <img width="100%" src="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=8" alt="Lacioris — Lycoris Radiata" />
 </picture>
 
 <br />
 
-Hi, I'm **Lacia** — you'll mostly find me online after midnight, with a cup of black coffee, a half-finished visual novel, and far too many tabs open.
-
-I like my interfaces delicate, my systems unforgiving, and my code clean enough that nobody suspects how stubborn I was getting it there.
+**Lacia** · full-stack web, internal systems, and Vietnamese visual novel localizations.  
+Building small, quiet things — mostly late at night.
 
 ---
 
