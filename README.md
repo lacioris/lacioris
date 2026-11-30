@@ -1,16 +1,14 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-light.svg?v=6" />
-  <img width="100%" src="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=6" alt="Lacioris — Nocturne · She / Her" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=7" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-light.svg?v=7" />
+  <img width="100%" src="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=7" alt="Lacioris — Lycoris Radiata" />
 </picture>
 
 <br />
 
-<sub><i>she / her · Dalat, Vietnam</i></sub>
+Hi, I'm **Lacia** — you'll mostly find me online after midnight, with a cup of black coffee, a half-finished visual novel, and far too many tabs open.
 
-I build quiet full-stack web apps, internal IT systems, and the occasional late-night translation — drawn to clean architecture, velvet dark modes, and things that are sharper than they look.
-
-When I'm not untangling servers or Docker containers, I'm usually somewhere between a visual novel, a cup of black coffee, and a line of text that refuses to translate itself cleanly.
+I like my interfaces delicate, my systems unforgiving, and my code clean enough that nobody suspects how stubborn I was getting it there.
 
 ---
 
@@ -37,14 +35,14 @@ When I'm not untangling servers or Docker containers, I'm usually somewhere betw
 
 <br />
 
-### Open Source &amp; Translations
+### Open Source
 
-- **[TsukiWeb](https://github.com/requinDr/tsukiweb-public/pull/138)** · [Live ↗](https://tsukiweb.holofield.fr) — Complete Vietnamese localization (`vi-lacia`) for *Tsukihime* & *PLUS-DISC* (442 scenes, 158k+ lines, custom script preprocessor).
+- **[TsukiWeb](https://github.com/requinDr/tsukiweb-public/pull/138)** · [Play ↗](https://tsukiweb.holofield.fr) — Complete Vietnamese localization (`vi-lacia`) for *Tsukihime* & *PLUS-DISC* (442 scenes, 158k+ lines, custom script preprocessor).
 - **[Liftgate](https://github.com/acking-you/liftgate/pull/35)** — Open-source contribution to an OpenAI/Anthropic API gateway over ACP.
 
 ---
 
-### Craft
+### Stack
 
 | | |
 | :--- | :--- |
@@ -56,6 +54,4 @@ When I'm not untangling servers or Docker containers, I'm usually somewhere betw
 
 <p align="center">
   <a href="https://github.com/lacioris?tab=repositories">Repositories</a>&nbsp;&nbsp;◆&nbsp;&nbsp;<a href="https://tsukiweb.holofield.fr">TsukiWeb</a>&nbsp;&nbsp;◆&nbsp;&nbsp;<a href="https://fittrack-iota-three.vercel.app">FitTrack</a>
-  <br /><br />
-  <sub><i>“Pretty things rarely stay harmless for long.”</i></sub>
 </p>
