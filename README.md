@@ -1,14 +1,14 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-light.svg?v=8" />
-  <img width="100%" src="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=8" alt="Lacioris — Lycoris Radiata" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=9" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-light.svg?v=9" />
+  <img width="100%" src="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=9" alt="Lacioris — Lycoris Radiata" />
 </picture>
 
 <br />
 
 *A quiet corner for the things I build, translate, and occasionally take apart.*
 
-I write software the way I read fiction — slowly, with little patience for clumsy endings. Most of my time goes into web applications, self-hosted systems, and translating Japanese visual novels into Vietnamese, where a single wrong word can ruin an entire scene.
+I write software the way I read fiction — slowly, with little patience for clumsy endings. Most of my time goes into web applications, self-hosted systems, and translating Japanese visual novels into my native tongue, where a single wrong word can ruin an entire scene.
 
 You won't find much noise here. Only what survived my standards.
 
