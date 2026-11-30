@@ -1,78 +1,78 @@
-<svg width="900" height="240" viewBox="0 0 900 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lacia — Full-stack Engineer &amp; Systems">
+<svg width="900" height="240" viewBox="0 0 900 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lacia — Nocturne · Systems &amp; Web">
   <defs>
-    <!-- Canvas surface -->
+    <!-- Deep obsidian-plum velvet canvas -->
     <linearGradient id="bg-dark" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0E1016" />
-      <stop offset="55%" stop-color="#0A0B0F" />
-      <stop offset="100%" stop-color="#08090C" />
+      <stop offset="0%" stop-color="#130C1B" />
+      <stop offset="45%" stop-color="#0B0711" />
+      <stop offset="100%" stop-color="#07050A" />
     </linearGradient>
 
-    <!-- Outer specular hairline -->
-    <linearGradient id="frame-dark" x1="0" y1="0" x2="0" y2="240" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.07" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12" />
-    </linearGradient>
-
-    <!-- Brushed silver title gradient -->
-    <linearGradient id="title-dark" x1="0" y1="74" x2="0" y2="124" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="100%" stop-color="#C0C9D9" />
-    </linearGradient>
-
-    <!-- Divider gradient -->
-    <linearGradient id="divider-dark" x1="0" y1="42" x2="0" y2="198" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
-    </linearGradient>
-
-    <!-- Orbital stroke gradients -->
-    <linearGradient id="ring-dark" x1="650" y1="62" x2="766" y2="178" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.34" />
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.30" />
-    </linearGradient>
-
-    <linearGradient id="orbit-dark" x1="610" y1="120" x2="806" y2="120" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.06" />
-      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.48" />
-      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.42" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.06" />
-    </linearGradient>
-
-    <!-- Ambient glows -->
-    <radialGradient id="glow-indigo-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(708 120) scale(210 155)">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.16" />
-      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    <!-- Smooth multi-stop chiaroscuro amethyst veil (upper-left key light) -->
+    <radialGradient id="mist-amethyst" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 24) rotate(18) scale(410 210)">
+      <stop offset="0%" stop-color="#7D3AB4" stop-opacity="0.22" />
+      <stop offset="35%" stop-color="#5D238E" stop-opacity="0.11" />
+      <stop offset="70%" stop-color="#351352" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#0B0711" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="glow-cyan-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(762 76) scale(130 105)">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.11" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    <!-- Soft oxblood-crimson bloom glow on the right -->
+    <radialGradient id="mist-crimson" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(736 118) scale(195 145)">
+      <stop offset="0%" stop-color="#C91624" stop-opacity="0.17" />
+      <stop offset="45%" stop-color="#7A0C16" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#07050A" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="star-glow-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(708 120) scale(26)">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32" />
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
-    </radialGradient>
+    <!-- Warm alabaster wordmark -->
+    <linearGradient id="title-dark" x1="0" y1="72" x2="0" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF5F0" />
+      <stop offset="100%" stop-color="#DFCFE8" />
+    </linearGradient>
 
-    <!-- Dot grid pattern & fade mask -->
-    <pattern id="dots-dark" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="0.85" fill="#E2E8F0" fill-opacity="0.14" />
-    </pattern>
+    <!-- Crimson hairline bar -->
+    <linearGradient id="crimson-bar" x1="54" y1="0" x2="118" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D91E2E" />
+      <stop offset="100%" stop-color="#7A0C16" stop-opacity="0" />
+    </linearGradient>
 
-    <radialGradient id="dots-mask-grad" cx="0.72" cy="0.5" r="0.60">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9" />
-      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.30" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05" />
-    </radialGradient>
+    <!-- Refined outer frame -->
+    <linearGradient id="frame-dark" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BBA0CF" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#5D238E" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#C91624" stop-opacity="0.28" />
+    </linearGradient>
 
-    <mask id="dots-mask">
-      <rect width="900" height="240" rx="16" fill="url(#dots-mask-grad)" />
-    </mask>
+    <!-- Organic spider-lily petal fills (tapered silk & oxblood) -->
+    <linearGradient id="petal-crimson-d" x1="734" y1="138" x2="670" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D38" stop-opacity="0.92" />
+      <stop offset="55%" stop-color="#B01120" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#6B0A14" stop-opacity="0.18" />
+    </linearGradient>
+
+    <linearGradient id="petal-crimson-r" x1="734" y1="138" x2="824" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DC1B33" stop-opacity="0.88" />
+      <stop offset="60%" stop-color="#9B0F1C" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#5A0810" stop-opacity="0.15" />
+    </linearGradient>
+
+    <linearGradient id="petal-plum-d" x1="734" y1="138" x2="734" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A5CC4" stop-opacity="0.52" />
+      <stop offset="60%" stop-color="#6D2E9B" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#3A1557" stop-opacity="0.06" />
+    </linearGradient>
+
+    <!-- Softly fading stem -->
+    <linearGradient id="stem-dark" x1="734" y1="138" x2="716" y2="238" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A884BE" stop-opacity="0.62" />
+      <stop offset="55%" stop-color="#6D4B82" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#07050A" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Stamen stroke gradient -->
+    <linearGradient id="stamen-dark" x1="734" y1="134" x2="734" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C91624" stop-opacity="0.88" />
+      <stop offset="70%" stop-color="#E11D38" stop-opacity="0.76" />
+      <stop offset="100%" stop-color="#F2EAE1" stop-opacity="0.55" />
+    </linearGradient>
 
     <clipPath id="card-clip-dark">
       <rect width="900" height="240" rx="16" />
@@ -80,76 +80,78 @@
   </defs>
 
   <g clip-path="url(#card-clip-dark)">
-    <!-- Base -->
+    <!-- Velvet canvas & chiaroscuro lighting -->
     <rect width="900" height="240" rx="16" fill="url(#bg-dark)" />
+    <rect width="900" height="240" rx="16" fill="url(#mist-amethyst)" />
+    <rect width="900" height="240" rx="16" fill="url(#mist-crimson)" />
 
-    <!-- Subtle atmospheric glows -->
-    <rect width="900" height="240" rx="16" fill="url(#glow-indigo-dark)" />
-    <rect width="900" height="240" rx="16" fill="url(#glow-cyan-dark)" />
+    <!-- Left column: Aristocratic editorial typography -->
+    <!-- Crimson diamond + tracked eyebrow -->
+    <path d="M 57 49 L 60.2 52.2 L 57 55.4 L 53.8 52.2 Z" fill="#D11A2A" />
+    <text x="70" y="55.5" fill="#B29AC4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" letter-spacing="2.8">NOCTURNE  ·  SYSTEMS &amp; WEB</text>
 
-    <!-- Faded architectural dot matrix -->
-    <rect width="900" height="240" rx="16" fill="url(#dots-dark)" mask="url(#dots-mask)" />
+    <!-- Classic Serif Wordmark + piercing oxblood-crimson period -->
+    <text x="51" y="120" font-family="'Didot', 'Bodoni 72', 'Playfair Display', 'Georgia', 'Times New Roman', serif" font-size="60" font-weight="400" font-style="italic" letter-spacing="1.2">
+      <tspan fill="url(#title-dark)">Lacia</tspan><tspan fill="#C91624" font-style="normal">.</tspan>
+    </text>
 
-    <!-- Left column: Editorial typography -->
-    <circle cx="56" cy="52" r="5.5" fill="#34D399" fill-opacity="0.18" />
-    <circle cx="56" cy="52" r="2.5" fill="#34D399" />
-    <text x="69" y="55.5" fill="#9AA4B2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="2.2">FULL-STACK  ·  SYSTEMS</text>
+    <!-- Razor-thin crimson rule -->
+    <line x1="54" y1="138" x2="118" y2="138" stroke="url(#crimson-bar)" stroke-width="1.4" />
 
-    <text x="48.5" y="114" fill="url(#title-dark)" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-2">Lacia</text>
+    <!-- Poised tagline + hanging-punctuation signature epigraph -->
+    <text x="54" y="164" fill="#DED3E6" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" letter-spacing="0.15">Full-stack architecture &amp; IT systems — built with quiet precision.</text>
+    <text x="48.5" y="191" fill="#B098C2" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-style="italic" letter-spacing="0.35">“The curtain falls, but the dream goes on.”</text>
 
-    <text x="52" y="148" fill="#B8C0CC" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" letter-spacing="-0.15">Building full-stack web apps &amp; reliable IT systems.</text>
-    <text x="52" y="170" fill="#828B9A" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="-0.1">Clean architecture, Dockerized delivery, quiet precision.</text>
-
-    <!-- Bottom editorial metadata -->
-    <line x1="52" y1="194" x2="86" y2="194" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" />
-    <text x="96" y="197.5" fill="#848D97" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" letter-spacing="1.4">DA LAT, VN  ·  11.94° N, 108.45° E</text>
-
-    <!-- Subtle vertical separator (balanced between text & emblem) -->
-    <line x1="518" y1="42" x2="518" y2="198" stroke="url(#divider-dark)" stroke-width="1" />
-
-    <!-- Right column: Precision orbital astrolabe motif -->
+    <!-- Right column: Calligraphic Red Spider Lily (Higanbana) -->
     <g>
-      <!-- Outer dashed ring -->
-      <circle cx="708" cy="120" r="86" stroke="#E2E8F0" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="2 6" />
+      <!-- Graceful stem fading naturally into shadow -->
+      <path d="M 734 140 C 731 168, 725 198, 715 238" stroke="url(#stem-dark)" stroke-width="1.6" stroke-linecap="round" />
+      <!-- Subtle calyx bract -->
+      <path d="M 734 140 C 728 148, 722 152, 717 154 C 723 149, 729 144, 734 139 Z" fill="#9A5CC4" fill-opacity="0.45" />
+      <path d="M 734 140 C 741 146, 747 150, 752 151 C 745 147, 739 143, 734 139 Z" fill="#9A5CC4" fill-opacity="0.38" />
 
-      <!-- Cardinal precision ticks on outer ring -->
-      <line x1="708" y1="28" x2="708" y2="38" stroke="#E2E8F0" stroke-opacity="0.24" stroke-width="1" />
-      <line x1="708" y1="202" x2="708" y2="212" stroke="#E2E8F0" stroke-opacity="0.24" stroke-width="1" />
-      <line x1="616" y1="120" x2="626" y2="120" stroke="#E2E8F0" stroke-opacity="0.24" stroke-width="1" />
-      <line x1="790" y1="120" x2="800" y2="120" stroke="#E2E8F0" stroke-opacity="0.24" stroke-width="1" />
+      <!-- Background translucent bruised-amethyst recurved petals -->
+      <path d="M 734 138 C 718 112, 694 96, 666 106 C 655 110, 648 119, 645 127 C 655 117, 670 112, 686 116 C 705 121, 720 131, 734 138 Z" fill="url(#petal-plum-d)" />
+      <path d="M 734 138 C 750 114, 774 100, 800 110 C 811 114, 818 123, 822 132 C 811 122, 796 117, 780 120 C 762 124, 747 132, 734 138 Z" fill="url(#petal-plum-d)" />
+      <path d="M 734 138 C 726 108, 714 82, 694 68 C 685 62, 675 63, 668 68 C 679 68, 692 75, 704 90 C 716 106, 726 123, 734 138 Z" fill="url(#petal-plum-d)" />
 
-      <!-- Mid gradient ring -->
-      <circle cx="708" cy="120" r="58" stroke="url(#ring-dark)" stroke-width="1" />
+      <!-- Primary crimson recurved silk-ribbon petals (signature ruffled Higanbana sweep) -->
+      <!-- Left-sweeping claw petal -->
+      <path d="M 734 138 C 712 106, 680 86, 646 92 C 632 95, 622 104, 617 113 C 629 102, 646 97, 666 103 C 690 110, 713 126, 734 138 Z" fill="url(#petal-crimson-d)" />
+      <!-- Upper-left arching petal -->
+      <path d="M 734 138 C 720 100, 704 68, 676 54 C 664 48, 652 51, 646 58 C 658 56, 674 63, 690 80 C 707 98, 722 119, 734 138 Z" fill="url(#petal-crimson-d)" />
+      <!-- Center-right soaring petal -->
+      <path d="M 734 138 C 732 98, 744 64, 768 48 C 778 41, 790 42, 797 48 C 785 48, 771 57, 758 76 C 745 96, 738 118, 734 138 Z" fill="url(#petal-crimson-r)" />
+      <!-- Right-sweeping claw petal -->
+      <path d="M 734 138 C 756 106, 788 86, 822 90 C 836 92, 846 100, 851 110 C 839 99, 822 95, 802 102 C 778 110, 755 126, 734 138 Z" fill="url(#petal-crimson-r)" />
+      <!-- Lower-left & lower-right curling petals -->
+      <path d="M 734 138 C 710 136, 684 144, 666 164 C 659 172, 658 180, 661 186 C 664 176, 674 164, 690 155 C 706 146, 721 141, 734 138 Z" fill="url(#petal-crimson-d)" fill-opacity="0.78" />
+      <path d="M 734 138 C 758 136, 784 144, 802 164 C 809 172, 810 180, 807 186 C 804 176, 794 164, 778 155 C 762 146, 747 141, 734 138 Z" fill="url(#petal-crimson-r)" fill-opacity="0.78" />
 
-      <!-- Inner fine ring -->
-      <circle cx="708" cy="120" r="30" stroke="#E2E8F0" stroke-opacity="0.15" stroke-width="1" />
+      <!-- Whip-like sweeping stamens with upward J-hooks & delicate tilted anthers -->
+      <path d="M 734 135 C 714 96, 684 64, 646 58 C 637 57, 631 52, 629 46" stroke="url(#stamen-dark)" stroke-width="0.95" stroke-linecap="round" />
+      <ellipse cx="628.5" cy="45" rx="2.8" ry="1.1" transform="rotate(-38 628.5 45)" fill="#E11D38" />
 
-      <!-- Tilted elliptical orbits -->
-      <ellipse cx="708" cy="120" rx="98" ry="34" transform="rotate(-24 708 120)" stroke="url(#orbit-dark)" stroke-width="1" />
-      <ellipse cx="708" cy="120" rx="74" ry="22" transform="rotate(32 708 120)" stroke="#E2E8F0" stroke-opacity="0.09" stroke-width="1" />
+      <path d="M 734 135 C 722 86, 712 48, 690 28 C 685 24, 680 23, 676 25" stroke="url(#stamen-dark)" stroke-width="0.9" stroke-linecap="round" />
+      <ellipse cx="675" cy="25.5" rx="2.6" ry="1.05" transform="rotate(-18 675 25.5)" fill="#E11D38" />
 
-      <!-- Centerpiece 4-point star & soft glow -->
-      <circle cx="708" cy="120" r="26" fill="url(#star-glow-dark)" />
-      <path d="M708 107 L710.6 117.4 L721 120 L710.6 122.6 L708 133 L705.4 122.6 L695 120 L705.4 117.4 Z" fill="#F8FAFC" />
+      <path d="M 734 135 C 734 84, 742 46, 762 24 C 766 20, 772 19, 776 21" stroke="url(#stamen-dark)" stroke-width="0.95" stroke-linecap="round" />
+      <ellipse cx="777" cy="21.5" rx="2.8" ry="1.1" transform="rotate(24 777 21.5)" fill="#E11D38" />
 
-      <!-- Orbital accent nodes (mathematically anchored on rings/ellipses) -->
-      <!-- Cyan node on r=58 at -135deg -->
-      <circle cx="667" cy="79" r="6.5" fill="#38BDF8" fill-opacity="0.18" />
-      <circle cx="667" cy="79" r="2.6" fill="#38BDF8" />
+      <path d="M 734 135 C 754 92, 784 60, 820 50 C 828 48, 834 44, 837 38" stroke="url(#stamen-dark)" stroke-width="0.9" stroke-linecap="round" />
+      <ellipse cx="837.5" cy="37" rx="2.7" ry="1.05" transform="rotate(42 837.5 37)" fill="#E11D38" />
 
-      <!-- Indigo node on tilted ellipse at 70deg -->
-      <circle cx="751.6" cy="135.5" r="6" fill="#818CF8" fill-opacity="0.20" />
-      <circle cx="751.6" cy="135.5" r="2.4" fill="#818CF8" />
+      <path d="M 734 135 C 764 102, 798 84, 834 82 C 842 82, 848 79, 852 74" stroke="url(#stamen-dark)" stroke-width="0.85" stroke-linecap="round" />
+      <ellipse cx="852.5" cy="73" rx="2.5" ry="1" transform="rotate(32 852.5 73)" fill="#D11A2A" />
 
-      <!-- Secondary pinpoint nodes anchored on r=58 and r=86 -->
-      <circle cx="735.2" cy="68.8" r="1.9" fill="#F1F5F9" fill-opacity="0.90" />
-      <circle cx="630.7" cy="157.7" r="1.7" fill="#94A3B8" fill-opacity="0.72" />
+      <path d="M 734 135 C 706 106, 672 86, 636 82 C 629 81, 623 78, 620 73" stroke="url(#stamen-dark)" stroke-width="0.8" stroke-linecap="round" stroke-opacity="0.78" />
+      <ellipse cx="619.5" cy="72" rx="2.4" ry="0.95" transform="rotate(-35 619.5 72)" fill="#C91624" />
     </g>
 
-    <!-- Quiet corner index -->
-    <text x="862" y="216" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="1.8">LACIA // 01</text>
+    <!-- Symmetrical bottom-right location stamp (aligned with quote baseline & 54px inset) -->
+    <text x="846" y="191" text-anchor="end" fill="#9B83AC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="2">DA LAT  ·  11.94° N</text>
   </g>
 
-  <!-- Crisp 1px outer hairline border -->
+  <!-- Crisp 1px outer frame -->
   <rect x="0.5" y="0.5" width="899" height="239" rx="15.5" stroke="url(#frame-dark)" stroke-width="1" />
 </svg>
