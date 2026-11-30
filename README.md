@@ -6,27 +6,29 @@
 
 <br />
 
-I'm **Lacioris** — a software developer based in Da Lat, working across full-stack web apps, internal IT systems, and visual novel localizations.
+*A quiet corner for the things I build, translate, and occasionally take apart.*
 
-I care a lot about how software actually feels once the novelty wears off: clean layouts, predictable systems, and small details most people only notice when they're missing. Lately I've been splitting my time between TypeScript/Next.js apps, Dockerized Linux setups, and Type-Moon translation tooling.
+I write software the way I read fiction — slowly, with little patience for clumsy endings. Most of my time goes into web applications, self-hosted systems, and translating Japanese visual novels into Vietnamese, where a single wrong word can ruin an entire scene.
+
+You won't find much noise here. Only what survived my standards.
 
 ---
 
-### Selected Works
+### Works
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/lacioris/pinedesk"><strong>PineDesk</strong></a>&nbsp;&nbsp;<sub>◆&nbsp;Lead</sub>
+      <a href="https://github.com/lacioris/pinedesk"><strong>PineDesk</strong></a>
       <br /><br />
-      <sub>IT Helpdesk &amp; lab asset platform for Dalat University — custom auth &amp; anti-abuse plugins, QR tagging, Nginx HTTPS proxy, and automated CI.</sub>
+      <sub>Internal helpdesk &amp; asset management on GLPI 11 — custom auth, anti-abuse guards, QR inventory, and Dockerized Nginx deployment.</sub>
       <br /><br />
       <sub><code>GLPI 11</code> · <code>PHP</code> · <code>Python</code> · <code>Nginx</code> · <code>Docker</code></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/lacioris/fittrack"><strong>FitTrack</strong></a>&nbsp;&nbsp;<sub>◆&nbsp;<a href="https://fittrack-iota-three.vercel.app">Live ↗</a></sub>
       <br /><br />
-      <sub>Minimalist workout &amp; nutrition PWA with per-set logging, progressive overload charts, Web Audio rest timer, and macro calculation.</sub>
+      <sub>Minimalist training &amp; nutrition PWA — per-set logging, progressive overload charts, Web Audio rest timer, and macro targets.</sub>
       <br /><br />
       <sub><code>Next.js 16</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Supabase</code></sub>
     </td>
@@ -35,20 +37,20 @@ I care a lot about how software actually feels once the novelty wears off: clean
 
 <br />
 
-### Open Source
+### Contributions
 
-- **[TsukiWeb](https://github.com/requinDr/tsukiweb-public/pull/138)** · [Play ↗](https://tsukiweb.holofield.fr) — Complete Vietnamese localization (`vi-lacia`) for *Tsukihime* & *PLUS-DISC* (442 scenes, 158k+ lines, custom script preprocessor).
-- **[Liftgate](https://github.com/acking-you/liftgate/pull/35)** — Open-source contribution to an OpenAI/Anthropic API gateway over ACP.
+- **[TsukiWeb](https://github.com/requinDr/tsukiweb-public/pull/138)** · [Play ↗](https://tsukiweb.holofield.fr) — Full Vietnamese localization (`vi-lacia`) for *Tsukihime* & *PLUS-DISC* (442 scenes, 158k+ lines, custom script preprocessor).
+- **[Liftgate](https://github.com/acking-you/liftgate/pull/35)** — Contribution to an OpenAI/Anthropic API gateway over ACP.
 
 ---
 
-### Stack
+### Toolkit
 
 | | |
 | :--- | :--- |
-| **Languages** | TypeScript · JavaScript · Python · PHP · SQL |
-| **Web & Data** | Next.js · React · Tailwind CSS · Node.js · Prisma · PostgreSQL · Supabase |
-| **Systems** | Docker · Nginx · Linux · GitHub Actions · Git |
+| **Core** | TypeScript · Python · PHP · SQL |
+| **Web** | Next.js · React · Tailwind CSS · Node.js · Prisma · Supabase |
+| **Infra** | Linux · Docker · Nginx · PostgreSQL |
 
 ---
 
