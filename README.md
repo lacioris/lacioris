@@ -6,8 +6,9 @@
 
 <br />
 
-**Lacia** · full-stack web, internal systems, and Vietnamese visual novel localizations.  
-Building small, quiet things — mostly late at night.
+I'm **Lacioris** — a software developer based in Da Lat, working across full-stack web apps, internal IT systems, and visual novel localizations.
+
+I care a lot about how software actually feels once the novelty wears off: clean layouts, predictable systems, and small details most people only notice when they're missing. Lately I've been splitting my time between TypeScript/Next.js apps, Dockerized Linux setups, and Type-Moon translation tooling.
 
 ---
 
