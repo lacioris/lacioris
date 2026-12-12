@@ -25,11 +25,3 @@ Web apps, self-hosted tools, and Vietnamese localizations for Japanese visual no
 
 - **[TsukiWeb](https://github.com/requinDr/tsukiweb-public/pull/138)** ([Play ↗](https://tsukiweb.holofield.fr)): Vietnamese translation for *Tsukihime* & *PLUS-DISC*
 - **[Liftgate](https://github.com/acking-you/liftgate/pull/35)**: OpenAI/Anthropic API gateway over ACP
-
-### Stack
-
-| | |
-| :--- | :--- |
-| **Core** | TypeScript · Python · PHP · SQL |
-| **Web** | Next.js · React · Tailwind CSS · Supabase |
-| **Infra** | Linux · Docker · Nginx · PostgreSQL |
