@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=10" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-light.svg?v=10" />
-  <img width="100%" src="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner-dark.svg?v=10" alt="Lacioris" />
-</picture>
+<img width="100%" src="https://raw.githubusercontent.com/lacioris/lacioris/main/assets/banner.gif?v=1" alt="Lacioris" />
 
 - **[PineDesk](https://github.com/lacioris/pinedesk)** — Helpdesk & asset management on GLPI 11
 - **[FitTrack](https://github.com/lacioris/fittrack)** ([Live ↗](https://fittrack-iota-three.vercel.app)) — Training & nutrition PWA
