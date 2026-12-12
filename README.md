@@ -1,5 +1,3 @@
-Web apps, self-hosted tools, and Vietnamese localizations for Japanese visual novels.
-
 ### Works
 
 <table>
